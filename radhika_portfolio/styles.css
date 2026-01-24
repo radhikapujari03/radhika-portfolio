@@ -7,14 +7,22 @@
 }
 
 :root {
-    --bg-color: #0f172a;
-    --text-primary: #f8fafc;
-    --text-secondary: #cbd5e1;
-    --accent-color: #8b5cf6;
-    --accent-glow: rgba(139, 92, 246, 0.5);
-    --glass-bg: rgba(255, 255, 255, 0.05);
-    --glass-border: rgba(255, 255, 255, 0.1);
-    --card-hover: rgba(255, 255, 255, 0.1);
+    --bg-color: #261621;
+    /* Dark Mulberry/Plum Background */
+    --text-primary: #fdf2f8;
+    /* Soft Pinkish White */
+    --text-secondary: #fbcfe8;
+    /* Light Pink */
+    --accent-color: #C54B8C;
+    /* User Requested Mulberry */
+    --accent-secondary: #9d3c70;
+    /* Darker shade for gradients */
+    --accent-glow: rgba(197, 75, 140, 0.5);
+    --glass-bg: rgba(255, 255, 255, 0.08);
+    --glass-border: rgba(197, 75, 140, 0.3);
+    --card-hover: rgba(197, 75, 140, 0.15);
+    --border-radius: 30px;
+    /* Even softer, pill-like corners */
 }
 
 html {
@@ -109,35 +117,27 @@ body {
     border-radius: 2px;
 }
 
-/* Navbar */
+/* Navbar - Floating Pill Design */
 .navbar {
     position: fixed;
-    top: 0;
-    width: 100%;
-    padding: 20px 0;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 1200px;
+    padding: 15px 30px;
     z-index: 1000;
-    transition: background 0.3s;
-    background: rgba(15, 23, 42, 0.8);
-    backdrop-filter: blur(10px);
-    border-bottom: 1px solid var(--glass-border);
-}
-
-.nav-container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.logo {
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: var(--text-primary);
-    text-decoration: none;
-    letter-spacing: -0.5px;
+    background: rgba(38, 22, 33, 0.6);
+    /* Darker semi-transparent base */
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    border-radius: 50px;
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.3);
 }
 
 .logo .accent {
     color: var(--accent-color);
+    text-shadow: 0 0 10px var(--accent-glow);
 }
 
 .nav-links {
@@ -203,12 +203,16 @@ body {
 }
 
 .title {
-    font-size: 4rem;
+    font-size: 4.5rem;
+    font-weight: 800;
     line-height: 1.1;
     margin-bottom: 20px;
-    background: linear-gradient(to right, #fff, #94a3b8);
+    background: linear-gradient(135deg, #fff 30%, var(--accent-color) 100%);
     -webkit-background-clip: text;
+    background-clip: text;
+    /* Standard property */
     -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 0 20px rgba(197, 75, 140, 0.3));
 }
 
 .role {
@@ -264,11 +268,14 @@ body {
 
 .glass-card {
     background: var(--glass-bg);
-    backdrop-filter: blur(12px);
+    backdrop-filter: blur(16px);
+    /* Increased blur */
     border: 1px solid var(--glass-border);
-    border-radius: 16px;
+    border-radius: var(--border-radius);
     padding: 30px;
-    transition: transform 0.3s, background 0.3s;
+    transition: transform 0.3s, background 0.3s, box-shadow 0.3s;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    /* Softer shadow */
 }
 
 /* Hero Profile Image Styling */
