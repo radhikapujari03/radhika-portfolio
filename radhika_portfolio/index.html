@@ -1,301 +1,620 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Radhika Pujari | AI & Analytics Portfolio</title>
-    <meta name="description"
-        content="Portfolio of Radhika Pujari, an AI & Analytics specialist and Computer Engineering student.">
-
-    <!-- Fonts -->
+    <title>Radhika Pujari — Java Full Stack Developer</title>
+    <meta name="description" content="Radhika Pujari — Java Full Stack Developer & AI Enthusiast. BTech CSE (AI & Analytics), MIT ADT University, Pune. CGPA 8.40.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- CSS -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-    <!-- Background Elements -->
-    <div class="bg-gradient-1"></div>
-    <div class="bg-gradient-2"></div>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container nav-container">
-            <a href="#" class="logo">Radhika_Pujari<span class="accent">.</span></a>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact" class="btn-primary">Contact Me</a></li>
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- Ambient Decorative Background -->
+    <div class="ambient-bg" aria-hidden="true">
+        <div class="ambient-circle circle-rose"></div>
+        <div class="ambient-circle circle-sage"></div>
+        <div class="ambient-circle circle-blush"></div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+         NAVIGATION BAR
+    ═══════════════════════════════════════ -->
+    <header class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-brand">
+                <span class="brand-avatar">
+                    <img src="assets/profile.jpg" alt="Radhika Pujari">
+                </span>
+                <span class="brand-text">Radhika<span class="accent">.</span></span>
+            </a>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#about"          class="nav-item">About</a></li>
+                <li><a href="#skills"         class="nav-item">Skills</a></li>
+                <li><a href="#projects"       class="nav-item">Projects</a></li>
+                <li><a href="#experience"     class="nav-item">Experience</a></li>
+                <li><a href="#education"      class="nav-item">Education</a></li>
+                <li><a href="#certifications" class="nav-item">Certifications</a></li>
+                <li><a href="#achievements"   class="nav-item">Awards</a></li>
             </ul>
-            <div class="mobile-toggle">
-                <i class="fas fa-bars"></i>
+
+            <div class="nav-actions">
+                <button class="theme-btn" id="theme-btn" aria-label="Toggle Dark and Light Theme" title="Switch Theme">
+                    <i class="fas fa-moon dark-icon"></i>
+                    <i class="fas fa-sun light-icon"></i>
+                </button>
+                <a href="#contact" class="nav-cta">Let's Talk <i class="fas fa-arrow-right"></i></a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span><span></span><span></span>
+                </button>
             </div>
         </div>
-    </nav>
+    </header>
 
-    <!-- Hero Section -->
+    <!-- ═══════════════════════════════════════
+         HERO SECTION
+    ═══════════════════════════════════════ -->
     <section id="hero" class="hero">
-        <div class="container hero-container">
-            <div class="hero-content">
-                <span class="subtitle">Hello, I'm</span>
-                <h1 class="title">Radhika Pujari</h1>
-                <h2 class="role">AI & Analytics Specialist</h2>
-                <p class="description">
-                    BTech CSE Student at MIT ADT University. Passionate about building data-driven applications
-                    and solving real-world problems with Artificial Intelligence and Full Stack Development.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn-primary">View Projects</a>
-                    <a href="#contact" class="btn-secondary">Let's Talk</a>
+        <div class="container hero-grid">
+            <div class="hero-content" data-reveal="left">
+                <div class="status-pill">
+                    <span class="status-dot"></span>
+                    <span>Available for Internships · Graduating 2027</span>
                 </div>
-                <div class="social-links">
-                    <a href="https://www.linkedin.com/in/radhika-pujari-5326062a2" target="_blank" title="LinkedIn"><i
-                            class="fab fa-linkedin-in"></i></a>
-                    <a href="https://github.com/radha0303" target="_blank" title="GitHub"><i
-                            class="fab fa-github"></i></a>
-                    <a href="mailto:saipujari335@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+
+                <h1 class="hero-title">
+                    Hi, I'm <span class="name-gradient">Radhika Pujari</span>
+                    <span class="hero-subline">Java Full Stack Developer</span>
+                </h1>
+
+                <div class="hero-typed-row">
+                    <span class="typed-prefix">Specializing in</span>
+                    <span id="typed" class="typed-text"></span><span class="type-cursor">|</span>
+                </div>
+
+                <p class="hero-desc">
+                    Computer Engineering student specializing in <strong>AI &amp; Analytics</strong> at
+                    <strong>MIT ADT University, Pune</strong> (graduating in 2027). Building reliable full-stack
+                    applications with <strong>Java, Spring Boot, JDBC, MySQL, and React.js</strong>.
+                </p>
+
+                <div class="hero-cta-group">
+                    <a href="#projects" class="btn-primary">
+                        <span>View Projects</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn-secondary">
+                        <i class="fas fa-envelope"></i>
+                        <span>Contact Me</span>
+                    </a>
+                </div>
+
+                <!-- Statistics Cards -->
+                <div class="hero-stats">
+                    <div class="stat-card card-surface">
+                        <span class="stat-val" data-count="8.40" data-decimal="2">0</span>
+                        <span class="stat-lbl">B.Tech CGPA</span>
+                    </div>
+                    <div class="stat-card card-surface">
+                        <span class="stat-val" data-count="250" data-suffix="+">0</span>
+                        <span class="stat-lbl">LeetCode DSA</span>
+                    </div>
+                    <div class="stat-card card-surface">
+                        <span class="stat-val" data-count="4" data-suffix="+">0</span>
+                        <span class="stat-lbl">Certifications</span>
+                    </div>
+                    <div class="stat-card card-surface">
+                        <span class="stat-val" data-count="11" data-suffix="/45">0</span>
+                        <span class="stat-lbl">Kumbh Mela</span>
+                    </div>
                 </div>
             </div>
-            <div class="hero-visual">
-                <div class="glass-card float-card">
-                    <div class="code-snippet">
-                        <span class="keyword">class</span> <span class="class-name">Developer</span> {<br>
-                        &nbsp;&nbsp;<span class="keyword">constructor</span>() {<br>
-                        &nbsp;&nbsp;&nbsp;&nbsp;<span class="this">this</span>.name = <span
-                            class="string">"Radhika"</span>;<br>
-                        &nbsp;&nbsp;&nbsp;&nbsp;<span class="this">this</span>.skills = [<span
-                            class="string">"AI"</span>, <span class="string">"ML"</span>, <span
-                            class="string">"Web"</span>];<br>
-                        &nbsp;&nbsp;}<br>
-                        }
+
+            <!-- Right: Portrait Card + Floating Tech Badges -->
+            <div class="hero-visual" data-reveal="right">
+                <div class="portrait-wrapper">
+                    <div class="portrait-backdrop"></div>
+                    <div class="portrait-card card-surface">
+                        <img src="assets/profile.jpg" alt="Radhika Rishikesh Pujari" class="portrait-img">
+                        <div class="portrait-caption">
+                            <div class="pc-identity">
+                                <span class="po-name">Radhika R. Pujari</span>
+                                <span class="po-loc"><i class="fas fa-map-marker-alt"></i> Pune, India</span>
+                            </div>
+                            <div class="po-socials">
+                                <a href="https://www.linkedin.com/in/radhika-pujari-5326062a2" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="https://github.com/radha0303" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                                <a href="https://leetcode.com" target="_blank" aria-label="LeetCode"><i class="fas fa-code"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Floating Technology Badges -->
+                    <div class="float-badge badge-java card-surface">
+                        <span class="fb-icon rose-tint"><i class="fab fa-java"></i></span>
+                        <div>
+                            <div class="fb-title">Java</div>
+                            <div class="fb-sub">Core &amp; JDBC</div>
+                        </div>
+                    </div>
+
+                    <div class="float-badge badge-spring card-surface">
+                        <span class="fb-icon sage-tint"><i class="fas fa-leaf"></i></span>
+                        <div>
+                            <div class="fb-title">Spring Boot</div>
+                            <div class="fb-sub">REST APIs</div>
+                        </div>
+                    </div>
+
+                    <div class="float-badge badge-react card-surface">
+                        <span class="fb-icon rose-tint"><i class="fab fa-react"></i></span>
+                        <div>
+                            <div class="fb-title">React</div>
+                            <div class="fb-sub">Modern UI</div>
+                        </div>
+                    </div>
+
+                    <div class="float-badge badge-node card-surface">
+                        <span class="fb-icon sage-tint"><i class="fab fa-node-js"></i></span>
+                        <div>
+                            <div class="fb-title">Node.js</div>
+                            <div class="fb-sub">Express &amp; MongoDB</div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="section">
+    <!-- ═══════════════════════════════════════
+         ABOUT SECTION
+    ═══════════════════════════════════════ -->
+    <section id="about" class="section section-alt">
         <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <p>
-                    I am a third-year Computer Engineering student specializing in <strong>AI & Analytics</strong> at
-                    MIT ADT University, Pune.
-                    I have a strong foundation in full-stack web development (Frontend & Backend), Java, SQL, and DSA.
-                </p>
-                <p>
-                    I have completed multiple projects in software development and am actively seeking an internship to
-                    apply my skills
-                    in building robust data-driven applications. My goal is to leverage technology to create impactful
-                    solutions.
-                </p>
+            <div class="section-head" data-reveal="up">
+                <span class="section-kicker">01 · About Me</span>
+                <h2 class="section-title">Crafting thoughtful software with clean architecture</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card card-surface" data-reveal="up">
+                    <p>
+                        I am a <strong>Computer Engineering student</strong> specializing in
+                        <strong>AI &amp; Analytics</strong> at <strong>MIT ADT University, Pune</strong>,
+                        graduating in <strong>2027</strong>, with hands-on experience in <strong>Java Full Stack
+                        Development</strong> using Java, Spring Boot, JDBC, MySQL, and REST APIs.
+                    </p>
+                    <p>
+                        With a strong foundation in <strong>Object-Oriented Programming, Data Structures
+                        &amp; Algorithms, DBMS,</strong> and <strong>SQL</strong>, I enjoy building backend
+                        application functionality, implementing structured database operations, and ensuring
+                        reliability through debugging and functional testing.
+                    </p>
+                    <div class="about-meta-grid">
+                        <div class="meta-box">
+                            <i class="fas fa-location-dot"></i>
+                            <span>Loni Kalbhor, Pune, India</span>
+                        </div>
+                        <div class="meta-box">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 8626007665</span>
+                        </div>
+                        <div class="meta-box">
+                            <i class="fas fa-envelope"></i>
+                            <span>saipujari335@gmail.com</span>
+                        </div>
+                        <div class="meta-box">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>B.Tech CSE (AI &amp; Analytics) · 8.40 CGPA</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-side" data-reveal="up" data-reveal-delay="120">
+                    <div class="editorial-card card-surface">
+                        <div class="ec-header">
+                            <span class="ec-dot rose"></span>
+                            <span class="ec-dot sage"></span>
+                            <span class="ec-dot blush"></span>
+                            <span class="ec-file">Radhika.java</span>
+                        </div>
+                        <pre class="ec-body"><span class="k">public class</span> <span class="c">Radhika</span> {
+  <span class="k">String</span> role = <span class="s">"Java Full Stack Dev"</span>;
+  <span class="k">String</span> university = <span class="s">"MIT ADT, Pune"</span>;
+  <span class="k">String[]</span> stack = {
+    <span class="s">"Java"</span>, <span class="s">"Spring Boot"</span>,
+    <span class="s">"React.js"</span>, <span class="s">"MySQL"</span>
+  };
+  <span class="k">int</span> leetcodeSolved = <span class="n">250</span>;
+  <span class="k">boolean</span> openToWork = <span class="b">true</span>;
+}</pre>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Skills Section -->
+    <!-- ═══════════════════════════════════════
+         SKILLS SECTION
+    ═══════════════════════════════════════ -->
     <section id="skills" class="section">
         <div class="container">
-            <h2 class="section-title">Technical Skills</h2>
+            <div class="section-head" data-reveal="up">
+                <span class="section-kicker">02 · Technical Skills</span>
+                <h2 class="section-title">Languages, frameworks &amp; engineering tools</h2>
+            </div>
+
             <div class="skills-grid">
-                <!-- Programming Languages -->
-                <div class="skill-category glass-card">
-                    <h3><i class="fas fa-code"></i> Languages</h3>
-                    <div class="skill-tags">
-                        <span class="tag">Python</span>
-                        <span class="tag">Java</span>
-                        <span class="tag">C++</span>
-                        <span class="tag">SQL</span>
-                        <span class="tag">HTML/CSS</span>
-                        <span class="tag">English</span>
-                        <span class="tag">Hindi</span>
-                        <span class="tag">Marathi</span>
-                        <span class="tag">German</span>
+                <div class="skill-card card-surface" data-reveal="up" data-reveal-delay="0">
+                    <div class="sc-head">
+                        <span class="sc-icon rose-tint"><i class="fas fa-code"></i></span>
+                        <h3>Programming Languages</h3>
+                    </div>
+                    <div class="sc-pills">
+                        <span class="pill-rose">Java</span>
+                        <span class="pill-sage">JavaScript</span>
+                        <span class="pill-rose">Python</span>
+                        <span class="pill-sage">SQL</span>
                     </div>
                 </div>
 
-                <!-- Tools & Frameworks -->
-                <div class="skill-category glass-card">
-                    <h3><i class="fas fa-tools"></i> Tools & Tech</h3>
-                    <div class="skill-tags">
-                        <span class="tag">MySQL</span>
-                        <span class="tag">Excel</span>
-                        <span class="tag">Eclipse</span>
-                        <span class="tag">IntelliJ IDEA</span>
-                        <span class="tag">VS Code</span>
-                        <span class="tag">VN Video Editor</span>
-                        <span class="tag">Canva</span>
-                        <span class="tag">Figma</span>
+                <div class="skill-card card-surface" data-reveal="up" data-reveal-delay="60">
+                    <div class="sc-head">
+                        <span class="sc-icon sage-tint"><i class="fas fa-palette"></i></span>
+                        <h3>Frontend Development</h3>
+                    </div>
+                    <div class="sc-pills">
+                        <span class="pill-sage">HTML5</span>
+                        <span class="pill-rose">CSS3</span>
+                        <span class="pill-sage">JavaScript</span>
+                        <span class="pill-rose">React.js</span>
+                        <span class="pill-sage">REST APIs</span>
+                    </div>
+                </div>
+
+                <div class="skill-card card-surface" data-reveal="up" data-reveal-delay="120">
+                    <div class="sc-head">
+                        <span class="sc-icon rose-tint"><i class="fab fa-java"></i></span>
+                        <h3>Backend Development</h3>
+                    </div>
+                    <div class="sc-pills">
+                        <span class="pill-rose">Spring Boot</span>
+                        <span class="pill-sage">Node.js</span>
+                        <span class="pill-rose">Express.js</span>
+                        <span class="pill-sage">Core Java &amp; OOP</span>
+                        <span class="pill-rose">JDBC</span>
+                        <span class="pill-sage">Collections &amp; Exceptions</span>
+                        <span class="pill-rose">CRUD &amp; API Integration</span>
+                    </div>
+                </div>
+
+                <div class="skill-card card-surface" data-reveal="up" data-reveal-delay="180">
+                    <div class="sc-head">
+                        <span class="sc-icon sage-tint"><i class="fas fa-database"></i></span>
+                        <h3>Databases</h3>
+                    </div>
+                    <div class="sc-pills">
+                        <span class="pill-sage">MySQL</span>
+                        <span class="pill-rose">MongoDB</span>
+                        <span class="pill-sage">SQLite</span>
+                        <span class="pill-rose">SQL Queries &amp; Joins</span>
+                        <span class="pill-sage">DBMS</span>
+                    </div>
+                </div>
+
+                <div class="skill-card card-surface" data-reveal="up" data-reveal-delay="240">
+                    <div class="sc-head">
+                        <span class="sc-icon rose-tint"><i class="fas fa-brain"></i></span>
+                        <h3>AI &amp; Machine Learning</h3>
+                    </div>
+                    <div class="sc-pills">
+                        <span class="pill-rose">AI &amp; Analytics</span>
+                        <span class="pill-sage">Generative AI</span>
+                        <span class="pill-rose">Face Recognition</span>
+                        <span class="pill-sage">Gemini Chatbot</span>
+                        <span class="pill-rose">Machine Learning</span>
+                    </div>
+                </div>
+
+                <div class="skill-card card-surface" data-reveal="up" data-reveal-delay="300">
+                    <div class="sc-head">
+                        <span class="sc-icon sage-tint"><i class="fas fa-tools"></i></span>
+                        <h3>Tools &amp; Technologies</h3>
+                    </div>
+                    <div class="sc-pills">
+                        <span class="pill-sage">Git &amp; GitHub</span>
+                        <span class="pill-rose">VS Code</span>
+                        <span class="pill-sage">Eclipse IDE</span>
+                        <span class="pill-rose">DSA</span>
+                        <span class="pill-sage">OS &amp; Networks</span>
+                        <span class="pill-rose">SDLC &amp; Testing</span>
+                        <span class="pill-sage">Debugging &amp; Validation</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="section">
+    <!-- ═══════════════════════════════════════
+         PROJECTS SECTION
+    ═══════════════════════════════════════ -->
+    <section id="projects" class="section section-alt">
         <div class="container">
-            <h2 class="section-title">Featured Projects</h2>
+            <div class="section-head" data-reveal="up">
+                <span class="section-kicker">03 · Featured Work</span>
+                <h2 class="section-title">Selected Projects</h2>
+            </div>
+
             <div class="projects-grid">
-
-                <!-- Project 1 -->
-                <div class="project-card glass-card">
-                    <div class="card-header">
-                        <h3>NLP Powered Fake News Detection</h3>
-                        <span class="year">2025 - 2026</span>
+                <!-- Project 1: BarterX -->
+                <article class="project-card card-surface" data-reveal="up">
+                    <div class="project-banner banner-rose">
+                        <div class="pb-icon"><i class="fas fa-exchange-alt"></i></div>
+                        <span class="pb-year">Apr 2026</span>
                     </div>
-                    <p class="role-subtitle">5th Semester</p>
-                    <p class="card-desc">
-                        Built an AI system to analyze and classify news as real or fake using NLP and Machine Learning.
-                        Implemented credibility scoring and real-time alerts to reduce the spread of misinformation.
-                    </p>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="project-card glass-card">
-                    <div class="card-header">
-                        <h3>AI HelpBot for ISRO Portal</h3>
-                        <span class="year">Hackathon 2025</span>
+                    <div class="project-body">
+                        <h3 class="project-title">BarterX</h3>
+                        <p class="project-sub">Database-Driven Barter Platform</p>
+                        <ul class="pc-bullets">
+                            <li>Developed a <strong>database-driven barter platform</strong> using Java, Spring Boot, and MySQL to manage item listings, user information, and exchange transactions.</li>
+                            <li>Implemented <strong>SQL queries, CRUD operations, database joins</strong>, and data retrieval to manage structured records and support efficient database operations.</li>
+                            <li>Performed <strong>functional testing, data validation, and debugging</strong> to identify errors, maintain data consistency, and improve application reliability.</li>
+                        </ul>
+                        <div class="pc-tags">
+                            <span>Java</span><span>Spring Boot</span><span>MySQL</span>
+                            <span>SQL Joins</span><span>CRUD</span><span>REST APIs</span>
+                        </div>
+                        <div class="pc-actions">
+                            <a href="https://github.com/radha0303" target="_blank" class="btn-primary btn-sm">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
                     </div>
-                    <p class="role-subtitle">Bharatiya Antariksh</p>
-                    <p class="card-desc">
-                        Developed a conversational AI prototype using Python and Flask to serve user queries for the
-                        ISRO MOSDAC portal.
-                        Leveraged spaCy for NLP to perform intent extraction from user queries against a structured JSON
-                        knowledgebase.
-                    </p>
-                </div>
+                </article>
 
-                <!-- Project 3 -->
-                <div class="project-card glass-card">
-                    <div class="card-header">
-                        <h3>AgriWaste Management & Marketplace</h3>
-                        <span class="year">2024 - 2025</span>
+                <!-- Project 2: Kumbh Medical System -->
+                <article class="project-card card-surface" data-reveal="up" data-reveal-delay="120">
+                    <div class="project-banner banner-sage">
+                        <div class="pb-icon"><i class="fas fa-hospital-alt"></i></div>
+                        <span class="pb-year">2025–2026</span>
                     </div>
-                    <p class="role-subtitle">4th Semester | Project Clear Vision</p>
-                    <p class="card-desc">
-                        Focused on helping farmers sell waste and reduce pollution.
-                        Aligned the team around the mission to bridge the gap between farmers and buyers through
-                        technology.
-                    </p>
-                </div>
-
-                <!-- Project 4 -->
-                <div class="project-card glass-card">
-                    <div class="card-header">
-                        <h3>Protect Her</h3>
-                        <span class="year">3rd Semester</span>
+                    <div class="project-body">
+                        <div class="pc-badge"><i class="fas fa-trophy"></i> Selected among 11 of 45 teams · Kumbh Mela 2026, Nashik</div>
+                        <h3 class="project-title">Kumbh Medical System</h3>
+                        <p class="project-sub">Healthcare Management Platform for Nashik Kumbh Mela</p>
+                        <ul class="pc-bullets">
+                            <li>Developed a <strong>healthcare management system</strong> for Nashik Kumbh Mela to manage devotee registration and their medical information.</li>
+                            <li>Implemented <strong>QR-based registration, REST APIs, and MongoDB operations</strong> to store, manage, and retrieve devotee records efficiently.</li>
+                            <li>Integrated <strong>AI-based face recognition</strong> and a <strong>Gemini-powered chatbot</strong> to support devotee identification and provide information to users.</li>
+                        </ul>
+                        <div class="pc-tags">
+                            <span>React.js</span><span>Node.js</span><span>Express.js</span>
+                            <span>MongoDB</span><span>QR Registration</span><span>Face Recognition</span><span>Gemini AI</span>
+                        </div>
+                        <div class="pc-actions">
+                            <a href="https://github.com/radha0303" target="_blank" class="btn-primary btn-sm">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
                     </div>
-                    <p class="role-subtitle">Selected For NAAC Exhibition</p>
-                    <p class="card-desc">
-                        Developed a mobile application enhancing safety for women by enabling real-time alerts, location
-                        tracking,
-                        and emergency support. Features include emergency contacts list and nearby police/hospital map
-                        integration.
-                    </p>
-                </div>
-
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Experience Section -->
+    <!-- ═══════════════════════════════════════
+         EXPERIENCE & EDUCATION TIMELINE
+    ═══════════════════════════════════════ -->
     <section id="experience" class="section">
         <div class="container">
-            <h2 class="section-title">Internship</h2>
-            <div class="experience-card glass-card">
-                <div class="exp-header">
-                    <h3>Java Full Stack Developer Virtual Intern</h3>
-                    <span class="company">Eduskills Academy</span>
+            <div class="section-head" data-reveal="up">
+                <span class="section-kicker">04 · Experience</span>
+                <h2 class="section-title">Internship Experience</h2>
+            </div>
+
+            <div class="timeline" data-reveal="up">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card card-surface">
+                        <div class="exp-top">
+                            <div class="exp-role-block">
+                                <div class="exp-icon"><i class="fas fa-laptop-code"></i></div>
+                                <div>
+                                    <h3>Java Full Stack Developer Intern</h3>
+                                    <p class="exp-company">AICTE · EduSkills Academy</p>
+                                </div>
+                            </div>
+                            <div class="exp-meta">
+                                <span class="exp-pill">Virtual</span>
+                                <span class="exp-date">April 2025 – June 2025</span>
+                            </div>
+                        </div>
+                        <ul class="exp-list">
+                            <li>Worked with structured data using <strong>MySQL and SQL queries</strong>, performing CRUD operations and database management to support efficient data storage and retrieval.</li>
+                            <li>Implemented <strong>JDBC connectivity and database integration</strong> to retrieve, manage, and process application data while supporting backend functionality and REST APIs.</li>
+                            <li>Performed <strong>data validation, functional testing, and debugging</strong> to identify inconsistencies, improve data accuracy, and maintain application reliability.</li>
+                        </ul>
+                    </div>
                 </div>
-                <span class="date">June 2025</span>
-                <ul class="exp-list">
-                    <li>Gained hands-on experience in HTML, CSS, JavaScript, Java, JDBC, and Spring Boot.</li>
-                    <li>Integrated MySQL database with Java using JDBC.</li>
-                </ul>
             </div>
         </div>
     </section>
 
-    <!-- Education Section -->
-    <section id="education" class="section">
+    <section id="education" class="section section-alt">
         <div class="container">
-            <h2 class="section-title">Education</h2>
-            <div class="timeline">
+            <div class="section-head" data-reveal="up">
+                <span class="section-kicker">05 · Education</span>
+                <h2 class="section-title">Academic Background</h2>
+            </div>
 
+            <div class="timeline" data-reveal="up">
                 <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content glass-card">
-                        <h3>BTech CSE (AI & Analytics)</h3>
-                        <p class="institution">MIT ADT University, Pune</p>
-                        <span class="date">2023 - 2027</span>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card card-surface edu-row">
+                        <div>
+                            <span class="edu-date">Aug 2023 – Present</span>
+                            <h3>B.Tech in Computer Engineering (AI &amp; Analytics)</h3>
+                            <p class="edu-school">MIT ADT University, Pune</p>
+                        </div>
+                        <span class="edu-grade highlight-grade">CGPA: 8.40</span>
                     </div>
                 </div>
 
                 <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content glass-card">
-                        <h3>HSC</h3>
-                        <p class="institution">Ma. Bapusaheb Gawade College, Takli Haji</p>
-                        <span class="date">2022 - 2023</span>
-                        <p class="grade">Percentage: 63.50%</p>
+                    <div class="timeline-marker sage"></div>
+                    <div class="timeline-card card-surface edu-row">
+                        <div>
+                            <span class="edu-date">Feb 2023</span>
+                            <h3>12th Grade (HSC)</h3>
+                            <p class="edu-school">Ma. Bapusaheb Gawade Jr. College, Takli Haji</p>
+                        </div>
+                        <span class="edu-grade">63.50%</span>
                     </div>
                 </div>
 
                 <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content glass-card">
-                        <h3>SSC</h3>
-                        <p class="institution">Shri Mulikadevi Vidya Mandir, Nighoj</p>
-                        <span class="date">2020 - 2021</span>
-                        <p class="grade">Percentage: 93.40%</p>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card card-surface edu-row">
+                        <div>
+                            <span class="edu-date">Mar 2021</span>
+                            <h3>10th Grade (SSC)</h3>
+                            <p class="edu-school">Shri Mulikadevi Vidyalaya, Nighoj</p>
+                        </div>
+                        <span class="edu-grade highlight-grade">93.40%</span>
                     </div>
                 </div>
-
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section">
-        <div class="container contact-container">
-            <h2 class="section-title">Get In Touch</h2>
-            <p class="contact-sub">Have a project in mind or want to discuss AI & Analytics?</p>
-            <div class="contact-wrapper glass-card">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <a href="mailto:saipujari335@gmail.com">saipujari335@gmail.com</a>
+    <!-- ═══════════════════════════════════════
+         CERTIFICATIONS & AWARDS
+    ═══════════════════════════════════════ -->
+    <section id="certifications" class="section">
+        <div class="container">
+            <div class="section-head" data-reveal="up">
+                <span class="section-kicker">06 · Certifications</span>
+                <h2 class="section-title">Verified Credentials</h2>
+            </div>
+
+            <div class="certs-grid">
+                <div class="cert-card card-surface" data-reveal="up" data-reveal-delay="0">
+                    <div class="cert-badge-icon rose-tint"><i class="fab fa-microsoft"></i></div>
+                    <div class="cert-info">
+                        <h4>Microsoft AI &amp; ML Engineering</h4>
+                        <p>Coursera · Microsoft</p>
                     </div>
-                    <div class="contact-item">
-                        <i class="fab fa-linkedin"></i>
-                        <a href="https://www.linkedin.com/in/radhika-pujari-5326062a2" target="_blank">LinkedIn
-                            Profile</a>
+                    <span class="cert-date">Sep 2026</span>
+                </div>
+
+                <div class="cert-card card-surface" data-reveal="up" data-reveal-delay="80">
+                    <div class="cert-badge-icon sage-tint"><i class="fas fa-robot"></i></div>
+                    <div class="cert-info">
+                        <h4>IBM Generative AI Engineering</h4>
+                        <p>Coursera · IBM</p>
                     </div>
-                    <div class="contact-item">
+                    <span class="cert-date">Sep 2026</span>
+                </div>
+
+                <div class="cert-card card-surface" data-reveal="up" data-reveal-delay="160">
+                    <div class="cert-badge-icon rose-tint"><i class="fab fa-aws"></i></div>
+                    <div class="cert-info">
+                        <h4>AWS Academy Graduate — Cloud Foundations</h4>
+                        <p>AWS Academy</p>
+                    </div>
+                    <span class="cert-date">2026</span>
+                </div>
+
+                <div class="cert-card card-surface" data-reveal="up" data-reveal-delay="240">
+                    <div class="cert-badge-icon sage-tint"><i class="fas fa-brain"></i></div>
+                    <div class="cert-info">
+                        <h4>IBM Machine Learning</h4>
+                        <p>Coursera · IBM</p>
+                    </div>
+                    <span class="cert-date">2025</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="section section-alt">
+        <div class="container">
+            <div class="section-head" data-reveal="up">
+                <span class="section-kicker">07 · Awards &amp; Highlights</span>
+                <h2 class="section-title">Activities &amp; Achievements</h2>
+            </div>
+
+            <div class="ach-grid">
+                <div class="ach-card card-surface" data-reveal="up" data-reveal-delay="0">
+                    <div class="ach-num">11<span>/45</span></div>
+                    <h4>Kumbh Mela 2026, Nashik Selection</h4>
+                    <p>Selected among <strong>11 teams out of 45</strong> for Kumbh Mela 2026, Nashik, with the Kumbh Medical System project.</p>
+                </div>
+
+                <div class="ach-card card-surface" data-reveal="up" data-reveal-delay="100">
+                    <div class="ach-num">250<span>+</span></div>
+                    <h4>LeetCode Problem Solving</h4>
+                    <p>Solved <strong>250+ Data Structures and Algorithms</strong> problems on LeetCode, strengthening coding and problem-solving skills.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         CONTACT SECTION
+    ═══════════════════════════════════════ -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="contact-banner" data-reveal="up">
+                <div class="cb-left">
+                    <span class="section-kicker">08 · Get In Touch</span>
+                    <h2>Let's build something meaningful together</h2>
+                    <p>Open to Java Full Stack &amp; Software Engineering internships and collaborative projects.</p>
+                    <a href="mailto:saipujari335@gmail.com" class="btn-primary">
+                        <span>saipujari335@gmail.com</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </a>
+                </div>
+                <div class="cb-links">
+                    <a href="tel:+918626007665" class="cb-link">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 8626007665</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/radhika-pujari-5326062a2" target="_blank" class="cb-link">
+                        <i class="fab fa-linkedin-in"></i>
+                        <span>LinkedIn Profile</span>
+                    </a>
+                    <a href="https://github.com/radha0303" target="_blank" class="cb-link">
                         <i class="fab fa-github"></i>
-                        <a href="https://github.com/radha0303" target="_blank">github.com/radha0303</a>
-                    </div>
+                        <span>github.com/radha0303</span>
+                    </a>
+                    <a href="https://leetcode.com" target="_blank" class="cb-link">
+                        <i class="fas fa-code"></i>
+                        <span>LeetCode (250+ Solved)</span>
+                    </a>
                 </div>
             </div>
-            <footer class="footer">
-                <p>&copy; 2026 Radhika Pujari. All rights reserved.</p>
-            </footer>
         </div>
+
+        <footer class="footer">
+            <div class="container footer-inner">
+                <span>&copy; 2026 <strong>Radhika Rishikesh Pujari</strong>. Crafted with care.</span>
+                <a href="#hero" class="footer-top">Back to top <i class="fas fa-arrow-up"></i></a>
+            </div>
+        </footer>
     </section>
+
+    <button class="btt" id="btt" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
 
     <script src="script.js"></script>
 </body>
-
 </html>
